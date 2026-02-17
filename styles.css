@@ -1,0 +1,995 @@
+/* /* ============================================
+   EduConnect - Design System & Styles
+   ============================================ */
+
+:root {
+  /* Colors */
+  --blue-50: #eff6ff;
+  --blue-100: #dbeafe;
+  --blue-200: #bfdbfe;
+  --blue-600: #2563eb;
+  --blue-700: #1d4ed8;
+
+  --purple-50: #faf5ff;
+  --purple-100: #f3e8ff;
+  --purple-200: #e9d5ff;
+  --purple-600: #9333ea;
+  --purple-700: #7e22ce;
+
+  --indigo-50: #eef2ff;
+  --indigo-100: #e0e7ff;
+  --indigo-600: #4f46e5;
+  --indigo-700: #4338ca;
+  --indigo-900: #312e81;
+
+  --green-100: #dcfce7;
+  --green-500: #22c55e;
+  --green-600: #16a34a;
+
+  --red-50: #fef2f2;
+  --red-500: #ef4444;
+  --red-600: #dc2626;
+  --red-700: #b91c1c;
+
+  --yellow-50: #fefce8;
+  --yellow-200: #fef08a;
+  --yellow-800: #854d0e;
+
+  --slate-50: #f8fafc;
+  --slate-100: #f1f5f9;
+  --slate-600: #475569;
+  --slate-700: #334155;
+
+  --gray-50: #f9fafb;
+  --gray-100: #f3f4f6;
+  --gray-200: #e5e7eb;
+  --gray-300: #d1d5db;
+  --gray-400: #9ca3af;
+  --gray-500: #6b7280;
+  --gray-600: #4b5563;
+  --gray-700: #374151;
+  --gray-900: #111827;
+
+  --white: #ffffff;
+
+  /* Spacing */
+  --spacing-1: 0.25rem;
+  --spacing-2: 0.5rem;
+  --spacing-3: 0.75rem;
+  --spacing-4: 1rem;
+  --spacing-5: 1.25rem;
+  --spacing-6: 1.5rem;
+  --spacing-8: 2rem;
+  --spacing-12: 3rem;
+
+  /* Border Radius */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.375rem;
+  --radius-lg: 0.5rem;
+  --radius-xl: 0.75rem;
+  --radius-2xl: 1rem;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --shadow-lg:
+    0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  --shadow-xl:
+    0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+  --shadow-2xl: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+
+  /* Transitions */
+  --transition-fast: 150ms ease;
+  --transition-normal: 200ms ease;
+  --transition-slow: 300ms ease;
+}
+
+/* Reset & Base */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue",
+    Arial, sans-serif;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+/* ============================================
+   Layout Utilities
+   ============================================ */
+
+.min-h-screen {
+  min-height: 100vh;
+}
+
+.flex {
+  display: flex;
+}
+
+.flex-col {
+  flex-direction: column;
+}
+
+.items-center {
+  align-items: center;
+}
+
+.items-start {
+  align-items: flex-start;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.justify-between {
+  justify-content: space-between;
+}
+
+.gap-2 {
+  gap: var(--spacing-2);
+}
+
+.gap-3 {
+  gap: var(--spacing-3);
+}
+
+.gap-4 {
+  gap: var(--spacing-4);
+}
+
+.gap-6 {
+  gap: var(--spacing-6);
+}
+
+.grid {
+  display: grid;
+}
+
+.grid-cols-2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.grid-cols-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.text-center {
+  text-align: center;
+}
+
+.mx-auto {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.w-full {
+  width: 100%;
+}
+
+.max-w-md {
+  max-width: 28rem;
+}
+
+.max-w-4xl {
+  max-width: 56rem;
+}
+
+.max-w-7xl {
+  max-width: 80rem;
+}
+
+/* ============================================
+   Gradients
+   ============================================ */
+
+.bg-gradient-blue {
+  background: linear-gradient(
+    to bottom right,
+    var(--blue-50),
+    var(--indigo-100)
+  );
+}
+
+.bg-gradient-purple {
+  background: linear-gradient(
+    to bottom right,
+    var(--purple-50),
+    var(--indigo-100)
+  );
+}
+
+.bg-gradient-landing {
+  background: linear-gradient(
+    to bottom right,
+    var(--blue-50),
+    var(--indigo-50),
+    var(--purple-50)
+  );
+}
+
+.bg-gradient-slate {
+  background: linear-gradient(
+    to bottom right,
+    var(--slate-50),
+    var(--gray-100)
+  );
+}
+
+/* ============================================
+   Cards
+   ============================================ */
+
+.card {
+  background: var(--white);
+  border-radius: var(--radius-2xl);
+  box-shadow: var(--shadow-xl);
+  padding: var(--spacing-8);
+}
+
+.card-lg {
+  background: var(--white);
+  border-radius: var(--radius-2xl);
+  box-shadow: var(--shadow-lg);
+  padding: var(--spacing-6);
+}
+
+.card-hover {
+  transition: all var(--transition-slow);
+}
+
+.card-hover:hover {
+  box-shadow: var(--shadow-2xl);
+  transform: scale(1.05);
+}
+
+/* ============================================
+   Typography
+   ============================================ */
+
+.text-5xl {
+  font-size: 3rem;
+  font-weight: 500;
+}
+
+.text-4xl {
+  font-size: 2.25rem;
+  font-weight: 500;
+}
+
+.text-2xl {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.text-xl {
+  font-size: 1.25rem;
+}
+
+.text-lg {
+  font-size: 1.125rem;
+}
+
+.text-sm {
+  font-size: 0.875rem;
+}
+
+.text-xs {
+  font-size: 0.75rem;
+}
+
+.font-medium {
+  font-weight: 500;
+}
+
+.font-semibold {
+  font-weight: 600;
+}
+
+.text-indigo-900 {
+  color: var(--indigo-900);
+}
+
+.text-gray-600 {
+  color: var(--gray-600);
+}
+
+.text-gray-500 {
+  color: var(--gray-500);
+}
+
+.text-gray-700 {
+  color: var(--gray-700);
+}
+
+.text-gray-900 {
+  color: var(--gray-900);
+}
+
+.text-white {
+  color: var(--white);
+}
+
+.text-blue-600 {
+  color: var(--blue-600);
+}
+
+.text-blue-700 {
+  color: var(--blue-700);
+}
+
+.text-purple-600 {
+  color: var(--purple-600);
+}
+
+.text-purple-700 {
+  color: var(--purple-700);
+}
+
+.text-indigo-600 {
+  color: var(--indigo-600);
+}
+
+.text-indigo-700 {
+  color: var(--indigo-700);
+}
+
+.text-red-500 {
+  color: var(--red-500);
+}
+
+.text-red-600 {
+  color: var(--red-600);
+}
+
+.text-green-600 {
+  color: var(--green-600);
+}
+
+/* ============================================
+   Buttons
+   ============================================ */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-2);
+  padding: var(--spacing-3) var(--spacing-4);
+  border-radius: var(--radius-lg);
+  font-weight: 500;
+  transition: all var(--transition-normal);
+}
+
+.btn-primary-blue {
+  background: var(--blue-600);
+  color: var(--white);
+  padding: var(--spacing-3) var(--spacing-6);
+  box-shadow: var(--shadow-md);
+}
+
+.btn-primary-blue:hover {
+  background: var(--blue-700);
+  box-shadow: var(--shadow-lg);
+}
+
+.btn-primary-purple {
+  background: var(--purple-600);
+  color: var(--white);
+  padding: var(--spacing-3) var(--spacing-6);
+  box-shadow: var(--shadow-md);
+}
+
+.btn-primary-purple:hover {
+  background: var(--purple-700);
+  box-shadow: var(--shadow-lg);
+}
+
+.btn-primary-indigo {
+  background: var(--indigo-600);
+  color: var(--white);
+  padding: var(--spacing-3) var(--spacing-6);
+  box-shadow: var(--shadow-md);
+}
+
+.btn-primary-indigo:hover {
+  background: var(--indigo-700);
+  box-shadow: var(--shadow-lg);
+}
+
+.btn-primary-slate {
+  background: var(--slate-600);
+  color: var(--white);
+  padding: var(--spacing-3) var(--spacing-6);
+  box-shadow: var(--shadow-md);
+}
+
+.btn-primary-slate:hover {
+  background: var(--slate-700);
+  box-shadow: var(--shadow-lg);
+}
+
+.btn-success {
+  background: var(--green-500);
+  color: var(--white);
+}
+
+.btn-success:hover {
+  background: var(--green-600);
+}
+
+.btn-danger {
+  background: var(--red-500);
+  color: var(--white);
+}
+
+.btn-danger:hover {
+  background: var(--red-600);
+}
+
+.btn-outline {
+  background: var(--white);
+  box-shadow: var(--shadow);
+  color: var(--gray-700);
+}
+
+.btn-outline:hover {
+  box-shadow: var(--shadow-md);
+  color: var(--red-600);
+}
+
+.btn-link {
+  background: transparent;
+  color: var(--gray-500);
+  text-decoration: underline;
+}
+
+.btn-link:hover {
+  color: var(--indigo-600);
+}
+
+.btn-text-blue {
+  color: var(--blue-600);
+}
+
+.btn-text-blue:hover {
+  color: var(--blue-700);
+}
+
+.btn-text-purple {
+  color: var(--purple-600);
+}
+
+.btn-text-purple:hover {
+  color: var(--purple-700);
+}
+
+.btn-text-gray {
+  color: var(--gray-600);
+}
+
+.btn-text-gray:hover {
+  color: var(--indigo-600);
+}
+
+.btn-back {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+  color: var(--gray-600);
+  margin-bottom: var(--spacing-6);
+  transition: color var(--transition-normal);
+}
+
+.btn-back:hover {
+  color: var(--purple-600);
+}
+
+.btn-icon {
+  padding: var(--spacing-2);
+  border-radius: var(--radius-md);
+  transition: all var(--transition-normal);
+}
+
+.btn-icon-danger:hover {
+  background: var(--red-50);
+  color: var(--red-700);
+}
+
+/* ============================================
+   Role Cards (Landing Page)
+   ============================================ */
+
+.role-card {
+  background: var(--white);
+  border-radius: var(--radius-2xl);
+  box-shadow: var(--shadow-xl);
+  padding: var(--spacing-8);
+  transition: all var(--transition-slow);
+  cursor: pointer;
+  border: none;
+  text-align: center;
+}
+
+.role-card:hover {
+  box-shadow: var(--shadow-2xl);
+  transform: scale(1.05);
+}
+
+.role-icon {
+  width: 5rem;
+  height: 5rem;
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto var(--spacing-6);
+  transition: background var(--transition-normal);
+}
+
+.role-icon-blue {
+  background: var(--blue-100);
+}
+
+.role-card:hover .role-icon-blue {
+  background: var(--blue-200);
+}
+
+.role-icon-purple {
+  background: var(--purple-100);
+}
+
+.role-card:hover .role-icon-purple {
+  background: var(--purple-200);
+}
+
+.role-badge {
+  padding: var(--spacing-2) var(--spacing-6);
+  border-radius: var(--radius-lg);
+  transition: background var(--transition-normal);
+}
+
+.role-badge-blue {
+  background: var(--blue-50);
+  color: var(--blue-700);
+}
+
+.role-card:hover .role-badge-blue {
+  background: var(--blue-100);
+}
+
+.role-badge-purple {
+  background: var(--purple-50);
+  color: var(--purple-700);
+}
+
+.role-card:hover .role-badge-purple {
+  background: var(--purple-100);
+}
+
+/* ============================================
+   Forms
+   ============================================ */
+
+.form-group {
+  margin-bottom: var(--spacing-4);
+}
+
+.form-label {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+  color: var(--gray-700);
+  margin-bottom: var(--spacing-2);
+  font-weight: 500;
+}
+
+.form-input,
+.form-select,
+.form-textarea {
+  width: 100%;
+  padding: var(--spacing-3) var(--spacing-4);
+  background: var(--gray-50);
+  border: 1px solid var(--gray-200);
+  border-radius: var(--radius-lg);
+  outline: none;
+  transition: all var(--transition-normal);
+}
+
+.form-input:focus,
+.form-select:focus,
+.form-textarea:focus {
+  border-color: var(--indigo-600);
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.2);
+}
+
+.form-input:disabled {
+  background: var(--gray-100);
+  cursor: not-allowed;
+}
+
+.form-textarea {
+  resize: none;
+  min-height: 5rem;
+}
+
+/* ============================================
+   Auth Icon Wrapper
+   ============================================ */
+
+.auth-icon-wrapper {
+  width: 4rem;
+  height: 4rem;
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto var(--spacing-4);
+}
+
+.auth-icon-wrapper-blue {
+  background: var(--blue-100);
+}
+
+.auth-icon-wrapper-purple {
+  background: var(--purple-100);
+}
+
+.auth-icon-wrapper-slate {
+  background: var(--slate-100);
+}
+
+/* ============================================
+   Alert Boxes
+   ============================================ */
+
+.alert {
+  padding: var(--spacing-3);
+  border-radius: var(--radius-lg);
+  margin-bottom: var(--spacing-4);
+}
+
+.alert-warning {
+  background: var(--yellow-50);
+  border: 1px solid var(--yellow-200);
+  color: var(--yellow-800);
+}
+
+.alert-info {
+  background: var(--blue-50);
+  border: 1px solid var(--blue-200);
+  color: var(--blue-700);
+}
+
+/* ============================================
+   Stats Cards
+   ============================================ */
+
+.stat-card {
+  background: var(--white);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-lg);
+  padding: var(--spacing-6);
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-3);
+}
+
+.stat-icon {
+  width: 3rem;
+  height: 3rem;
+  border-radius: var(--radius-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.stat-icon-blue {
+  background: var(--blue-100);
+  color: var(--blue-600);
+}
+
+.stat-icon-green {
+  background: var(--green-100);
+  color: var(--green-600);
+}
+
+.stat-icon-purple {
+  background: var(--purple-100);
+  color: var(--purple-600);
+}
+
+/* ============================================
+   Appointment Cards
+   ============================================ */
+
+.appointment-card {
+  border: 1px solid var(--indigo-200);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-5);
+  background: rgba(238, 242, 255, 0.5);
+  transition: box-shadow var(--transition-normal);
+}
+
+.appointment-card:hover {
+  box-shadow: var(--shadow-md);
+}
+
+.appointment-card-purple {
+  border-color: var(--purple-200);
+  background: rgba(250, 245, 255, 0.5);
+}
+
+.appointment-card-past {
+  border-color: var(--gray-200);
+  background: var(--gray-50);
+  opacity: 0.6;
+}
+
+.appointment-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-2);
+  padding: var(--spacing-1) var(--spacing-3);
+  border-radius: var(--radius-full);
+  font-size: 0.875rem;
+}
+
+.appointment-badge-purple {
+  background: var(--purple-100);
+  color: var(--purple-700);
+}
+
+.appointment-badge-indigo {
+  background: var(--indigo-100);
+  color: var(--indigo-700);
+}
+
+.appointment-time {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-2);
+  padding: var(--spacing-1) var(--spacing-3);
+  background: var(--white);
+  border-radius: var(--radius-md);
+  font-size: 0.875rem;
+}
+
+/* ============================================
+   Teacher/Admin Card
+   ============================================ */
+
+.teacher-card {
+  border: 1px solid var(--gray-200);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-6);
+  transition: box-shadow var(--transition-normal);
+}
+
+.teacher-card:hover {
+  box-shadow: var(--shadow-md);
+}
+
+/* ============================================
+   Empty State
+   ============================================ */
+
+.empty-state {
+  text-align: center;
+  padding: var(--spacing-12) 0;
+}
+
+.empty-state-icon {
+  width: 4rem;
+  height: 4rem;
+  color: var(--gray-300);
+  margin: 0 auto var(--spacing-3);
+}
+
+/* ============================================
+   Scrollable Lists
+   ============================================ */
+
+.scrollable-list {
+  max-height: 600px;
+  overflow-y: auto;
+  padding-right: var(--spacing-2);
+}
+
+.scrollable-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.scrollable-list::-webkit-scrollbar-track {
+  background: var(--gray-100);
+  border-radius: var(--radius-full);
+}
+
+.scrollable-list::-webkit-scrollbar-thumb {
+  background: var(--gray-300);
+  border-radius: var(--radius-full);
+}
+
+.scrollable-list::-webkit-scrollbar-thumb:hover {
+  background: var(--gray-400);
+}
+
+/* ============================================
+   Utility Classes
+   ============================================ */
+
+.hidden {
+  display: none !important;
+}
+
+.mb-2 {
+  margin-bottom: var(--spacing-2);
+}
+.mb-3 {
+  margin-bottom: var(--spacing-3);
+}
+.mb-4 {
+  margin-bottom: var(--spacing-4);
+}
+.mb-6 {
+  margin-bottom: var(--spacing-6);
+}
+.mb-8 {
+  margin-bottom: var(--spacing-8);
+}
+.mb-12 {
+  margin-bottom: var(--spacing-12);
+}
+
+.mt-1 {
+  margin-top: var(--spacing-1);
+}
+.mt-3 {
+  margin-top: var(--spacing-3);
+}
+.mt-4 {
+  margin-top: var(--spacing-4);
+}
+.mt-6 {
+  margin-top: var(--spacing-6);
+}
+.mt-8 {
+  margin-top: var(--spacing-8);
+}
+
+.ml-4 {
+  margin-left: var(--spacing-4);
+}
+.ml-7 {
+  margin-left: 1.75rem;
+}
+
+.py-8 {
+  padding-top: var(--spacing-8);
+  padding-bottom: var(--spacing-8);
+}
+.py-12 {
+  padding-top: var(--spacing-12);
+  padding-bottom: var(--spacing-12);
+}
+.px-4 {
+  padding-left: var(--spacing-4);
+  padding-right: var(--spacing-4);
+}
+.pt-3 {
+  padding-top: var(--spacing-3);
+}
+
+.border-t {
+  border-top: 1px solid var(--purple-200);
+}
+
+.border-indigo {
+  border-color: var(--indigo-200);
+}
+
+.italic {
+  font-style: italic;
+}
+
+.space-y-2 > * + * {
+  margin-top: var(--spacing-2);
+}
+.space-y-3 > * + * {
+  margin-top: var(--spacing-3);
+}
+.space-y-4 > * + * {
+  margin-top: var(--spacing-4);
+}
+.space-y-6 > * + * {
+  margin-top: var(--spacing-6);
+}
+
+/* ============================================
+   Responsive
+   ============================================ */
+
+@media (max-width: 768px) {
+  .grid-cols-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .grid-cols-3 {
+    grid-template-columns: 1fr;
+  }
+
+  .text-5xl {
+    font-size: 2rem;
+  }
+
+  .text-4xl {
+    font-size: 1.75rem;
+  }
+
+  .card {
+    padding: var(--spacing-6);
+  }
+
+  .role-card {
+    padding: var(--spacing-6);
+  }
+}
+
+/* ============================================
+   SVG Icons (inline)
+   ============================================ */
+
+.icon {
+  width: 1.25rem;
+  height: 1.25rem;
+  flex-shrink: 0;
+}
+
+.icon-sm {
+  width: 1rem;
+  height: 1rem;
+}
+
+.icon-lg {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.icon-xl {
+  width: 2rem;
+  height: 2rem;
+}
+
+.icon-2xl {
+  width: 2.5rem;
+  height: 2.5rem;
+}
+
+.icon-4xl {
+  width: 4rem;
+  height: 4rem;
+}
